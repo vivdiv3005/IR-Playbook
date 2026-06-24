@@ -310,9 +310,9 @@ with tab1:
                     st.session_state[k_owner] = new_owner
 
                 # SLA target
+                sla_txt = "<1h" if step["sla_min"] < 60 else str(step["sla_min"] // 60) + "h"
                 col_sla.markdown(
-                    f'<div style="font-size:11px;color:#888;padding-top:8px;">'
-                    f'SLA: {"<1h" if step["sla_min"]<60 else f"{step[chr(39)]sla_min{chr(39)]}//60}h"}</div>',
+                    f'<div style="font-size:11px;color:#888;padding-top:8px;">SLA: {sla_txt}</div>',
                     unsafe_allow_html=True
                 )
 
