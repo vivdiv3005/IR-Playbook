@@ -4,8 +4,7 @@ from datetime import datetime
 
 ### \--- CONFIGURATION & STYLING ---
 
-st.set\_page\_config(  
-page\_title="Incident Response Playbook",  
+st.set_page_config(page\_title="Incident Response Playbook",  
 page\_icon="🚨",  
 layout="wide"  
 )
